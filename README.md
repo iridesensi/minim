@@ -29,7 +29,7 @@ Windows 10 / 11 (64-bit) · Versi 1.0.0 · Gratis · Tanpa akun
 
 ## Apa itu MINIM
 
-MINIM (sebelumnya bernama MacShell) adalah lapisan antarmuka di atas Windows. Ia **tidak mengganti Windows**: aplikasi dan berkasmu tetap seperti semula. Dibuat dengan C++, Qt 6 Quick (QML), dan Win32, tanpa Electron atau WebView.
+MINIM adalah lapisan antarmuka di atas Windows. Ia **tidak mengganti Windows**: aplikasi dan berkasmu tetap seperti semula. Dibuat dengan C++, Qt 6 Quick (QML), dan Win32, tanpa Electron atau WebView.
 
 > [!NOTE]
 > Taskbar Windows disembunyikan secara bawaan. Kamu bisa [mengembalikannya kapan saja](docs/PEMECAHAN-MASALAH.md#taskbar-windows-tidak-muncul).
