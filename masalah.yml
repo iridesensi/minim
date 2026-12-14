@@ -2,18 +2,45 @@ name: Lapor masalah
 description: Ada yang tidak berjalan semestinya
 title: "Lapor masalah: "
 body:
+  - type: markdown
+    attributes:
+      value: "Laporan ini bisa dibaca semua orang. Jangan tulis data pribadi dan jangan unggah laporan crash."
+  - type: dropdown
+    id: bagian
+    attributes:
+      label: "Bagian yang bermasalah"
+      options: [Instalasi dan pembaruan, Menu Bar, Dock, MINIM Island, Widget, Pencarian, Control Center, Mission Control, Theme Studio dan ekstensi, Notifikasi, Today, Produktivitas, Performa dan memori, Lainnya]
+    validations:
+      required: true
   - type: textarea
+    id: masalah
     attributes:
       label: "Apa masalahnya?"
     validations:
       required: true
   - type: textarea
+    id: langkah
     attributes:
       label: "Apa yang kamu lakukan sebelum masalah muncul?"
     validations:
       required: true
   - type: textarea
+    id: harapan
     attributes:
-      label: "Versi MINIM dan Windows"
+      label: "Seharusnya bagaimana?"
     validations:
-      required: false
+      required: true
+  - type: input
+    id: versi-minim
+    attributes:
+      label: "Versi MINIM"
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: "Versi Windows"
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true

@@ -1,87 +1,152 @@
+<div align="center">
+
 # MINIM
 
-**Windows kamu, sudut pandang baru.** Aplikasi desktop dari IRIDESENSI yang menaruh aplikasi, kontrol, dan info penting di tempat yang gampang dijangkau.
+**Windows kamu, sudut pandang baru.**
 
-[**Unduh MINIM untuk Windows**](https://github.com/iridesensi/minim/releases/latest) · [**Website resmi**](https://minim-iridesensi.pages.dev/)
+Desktop shell dari IRIDESENSI yang menaruh aplikasi, kontrol, dan info penting di tempat yang gampang dijangkau.
+
+Windows 10 / 11 (64-bit) · Versi 1.0.0 · Gratis · Tanpa akun
+
+[**Unduh MINIM**](https://github.com/iridesensi/minim/releases/latest) · [Website resmi](https://minim-iridesensi.pages.dev/) · [Panduan](docs/PANDUAN.md) · [Lapor masalah](https://github.com/iridesensi/minim/issues/new/choose)
 
 ![Tampilan desktop dengan MINIM](assets/hero.png)
 
+</div>
+
+## Daftar isi
+
+- [Apa itu MINIM](#apa-itu-minim)
+- [Fitur](#fitur)
+- [Syarat sistem](#syarat-sistem)
+- [Cara pasang](#cara-pasang)
+- [Pintasan keyboard](#pintasan-keyboard)
+- [Kalau ada masalah](#kalau-ada-masalah)
+- [Privasi](#privasi)
+- [Dokumentasi](#dokumentasi)
+- [Pertanyaan umum](#pertanyaan-umum)
+- [Lisensi dan kontak](#lisensi-dan-kontak)
+
+## Apa itu MINIM
+
+MINIM (sebelumnya bernama MacShell) adalah lapisan antarmuka di atas Windows. Ia **tidak mengganti Windows**: aplikasi dan berkasmu tetap seperti semula. Dibuat dengan C++, Qt 6 Quick (QML), dan Win32, tanpa Electron atau WebView.
+
+> [!NOTE]
+> Taskbar Windows disembunyikan secara bawaan. Kamu bisa [mengembalikannya kapan saja](docs/PEMECAHAN-MASALAH.md#taskbar-windows-tidak-muncul).
+
 ## Fitur
 
-| Fitur | Kegunaan |
-|---|---|
-| MINIM Island | Musik, agenda, cuaca, dan baterai dari atas layar |
-| Dock | Membuka aplikasi favorit |
-| Menu Bar | Menu, jam, dan status perangkat |
-| Pencarian | Menemukan aplikasi dan perintah |
-| Control Center | Suara, kecerahan, dan tombol cepat |
-| Mission Control | Melihat semua jendela |
-| Widget | Jam, kalender, catatan, jam dunia |
+| Fitur | Kegunaan | Cara akses |
+|---|---|---|
+| MINIM Island | Musik, timer, notifikasi, dan status sistem | Arahkan kursor atau klik notch |
+| Dock | Aplikasi favorit dan yang sedang berjalan | Tepi bawah layar |
+| Menu Bar | Menu aplikasi aktif, baterai, volume, Wi-Fi, jam | Tepi atas layar |
+| Pencarian | Membuka aplikasi, menghitung, konversi | `Alt+Space` |
+| Control Center | Volume, kecerahan, Wi-Fi, Bluetooth, mode malam | Dari Menu Bar |
+| Mission Control | Melihat semua jendela | Antarmuka MINIM |
+| Widget | Jam, kalender, cuaca, tugas, catatan, jam dunia | Settings > Widget |
+| Theme Studio dan ekstensi | Warna, material, dan plugin | Settings |
+| Notifikasi | Menampilkan notifikasi Windows (perlu izin) | Settings > Modules |
+| Today | Kalender, libur nasional, jadwal sholat, cuaca | Klik jam di Menu Bar |
+| Produktivitas | Tugas, catatan, Pomodoro, stopwatch, File Shelf | Menu MINIM |
 
-![MINIM Island](assets/notch.png)
+Rincian tiap fitur ada di [docs/FITUR.md](docs/FITUR.md).
 
-## Kenali MINIM
-
-Desktop seharusnya lebih dari sekadar tempat membuka aplikasi dan menyimpan file. MINIM menaruh hal yang sering kamu pakai di tempat yang gampang dijangkau.
-
-### Apa itu MINIM
-
-Aplikasi desktop untuk Windows yang menyatukan akses cepat, informasi, personalisasi, dan produktivitas. Tidak perlu akun.
-
-<p align="center"><img src="assets/poster/01-apa-itu-minim.png" alt="Poster: Apa itu MINIM" width="420"></p>
+## Tangkapan layar
 
 ### MINIM Island
+![MINIM Island](assets/screenshots/notch.webp)
 
-Area di bagian atas layar, sering disebut notch. Buka untuk mengatur musik, melihat agenda dan tugas, serta mengecek cuaca dan baterai.
+| Pencarian | Control Center |
+|---|---|
+| ![Pencarian](assets/screenshots/search.webp) | ![Control Center](assets/screenshots/control.webp) |
 
-<p align="center"><img src="assets/poster/02-minim-island.png" alt="Poster: MINIM Island" width="420"></p>
+| Mission Control | Galeri widget |
+|---|---|
+| ![Mission Control](assets/screenshots/mission.webp) | ![Galeri widget](assets/screenshots/widget.webp) |
 
-### Dock dan Menu Bar
-
-Dock di bawah untuk membuka aplikasi. Menu Bar di atas menampilkan menu, jam, baterai, suara, dan jaringan.
-
-<p align="center"><img src="assets/poster/03-dock-menu-bar.png" alt="Poster: Dock dan Menu Bar" width="420"></p>
-
-### Pencarian dan Control Center
-
-Ketik untuk mencari aplikasi atau perintah. Atur suara, kecerahan, timer, dan mode fokus dari satu panel.
-
-<p align="center"><img src="assets/poster/04-pencarian-control-center.png" alt="Poster: Pencarian dan Control Center" width="420"></p>
-
-### Widget dan Mission Control
-
-Pasang jam, kalender, catatan, dan jam dunia di desktop. Mission Control menampilkan semua jendela yang terbuka.
-
-<p align="center"><img src="assets/poster/05-widget-mission-control.png" alt="Poster: Widget dan Mission Control" width="420"></p>
-
-### Semua fitur
-
-Ringkasan seluruh fitur MINIM dalam satu halaman.
-
-<p align="center"><img src="assets/poster/06-semua-fitur.png" alt="Poster: Semua fitur" width="420"></p>
+<details>
+<summary><b>Kenali MINIM lewat enam poster</b></summary>
+<br>
+<p align="center">
+<img src="assets/poster/01-apa-itu-minim.png" alt="Poster: Apa itu MINIM" width="400">
+<img src="assets/poster/02-minim-island.png" alt="Poster: MINIM Island" width="400">
+<img src="assets/poster/03-dock-menu-bar.png" alt="Poster: Dock dan Menu Bar" width="400">
+<img src="assets/poster/04-pencarian-control-center.png" alt="Poster: Pencarian dan Control Center" width="400">
+<img src="assets/poster/05-widget-mission-control.png" alt="Poster: Widget dan Mission Control" width="400">
+<img src="assets/poster/06-semua-fitur.png" alt="Poster: Semua fitur" width="400">
+</p>
+</details>
 
 ## Syarat sistem
 
-Windows 10 atau Windows 11, 64-bit.
+- Windows 10 atau Windows 11, 64-bit
+- Internet hanya untuk fitur tertentu (cuaca, lirik, kurs, pencarian web)
+- Kecerahan monitor eksternal memerlukan dukungan DDC/CI
+- Now Playing memerlukan pemutar yang didukung sesi media Windows
 
 ## Cara pasang
 
 1. Buka [halaman rilis](https://github.com/iridesensi/minim/releases/latest), unduh `MINIM-Setup-1.0.0-Windows-x64.exe`.
-2. Jalankan installer, lalu ikuti layar sambutan.
+2. Jalankan installer.
+3. Buka MINIM, lalu ikuti layar sambutan.
 
-Installer mungkin memunculkan peringatan Windows SmartScreen karena belum ditandatangani atau belum punya reputasi. Pastikan berkasnya dari halaman rilis resmi ini. Kalau ragu, jangan dijalankan.
+> [!WARNING]
+> Windows SmartScreen mungkin memperingatkan installer karena belum ditandatangani atau belum punya reputasi. Pastikan berkasnya dari halaman rilis resmi ini. Kalau ragu, jangan dijalankan.
+
+**Menghapus MINIM:** buka pintasan *Restore Windows Taskbar* di grup MINIM, lalu hapus lewat Settings Windows > Apps.
+
+## Pintasan keyboard
+
+| Tombol | Fungsi |
+|---|---|
+| `Alt+Space` | Pencarian |
+| `Ctrl+Alt+Space` | Cadangan pencarian |
+| `Ctrl+F2` | Fokus Menu Bar |
+| `Ctrl+F3` | Fokus Dock |
+| `Shift+F10` | Menu konteks Dock |
+| `Esc` | Keluar atau tutup |
 
 ## Kalau ada masalah
 
-| Keadaan | Jalankan |
+| Keadaan | Yang bisa dilakukan |
 |---|---|
 | Taskbar Windows tidak muncul | `MINIM.exe --restore-taskbar` |
-| MINIM sulit dibuka | `MINIM.exe --safe-mode` |
+| MINIM crash atau sulit dibuka | `MINIM.exe --safe-mode` |
+| `Alt+Space` tidak membuka pencarian | Pakai `Ctrl+Alt+Space` |
 
-Masalah lain atau ide baru: [buat laporan](https://github.com/iridesensi/minim/issues/new/choose). Laporan di GitHub bisa dibaca semua orang, jadi jangan tulis kata sandi atau data pribadi.
+Selengkapnya di [Pemecahan masalah](docs/PEMECAHAN-MASALAH.md). Belum selesai? [Buat laporan](https://github.com/iridesensi/minim/issues/new/choose).
 
-## Lisensi
+## Privasi
 
-Gratis dipakai. Lihat [LICENSE](LICENSE). Repo ini untuk unduhan, informasi, dan laporan masalah.
+Tidak ada akun dan telemetri. Beberapa fitur menghubungi layanan pihak ketiga, dan **lirik aktif secara bawaan** (info lagu dikirim ke lrclib.net). Lihat [docs/PRIVASI.md](docs/PRIVASI.md).
 
-Dibuat oleh IRIDESENSI. Info lengkap di [website resmi](LINK_WEBSITE_MINIM).
+## Dokumentasi
+
+| Dokumen | Isi |
+|---|---|
+| [Panduan](docs/PANDUAN.md) | Dari pemasangan sampai pemakaian tiap fitur |
+| [Fitur](docs/FITUR.md) | Rincian dan contoh pemakaian |
+| [Pengaturan](docs/PENGATURAN.md) | Kunci pengaturan dan nilai bawaan |
+| [Pemecahan masalah](docs/PEMECAHAN-MASALAH.md) | Solusi kendala umum |
+| [Privasi](docs/PRIVASI.md) | Data yang diproses dan dikirim |
+| [Catatan rilis](CHANGELOG.md) | Perubahan per versi |
+
+## Pertanyaan umum
+
+**Apakah MINIM gratis?** Ya, gratis dipakai sesuai [LICENSE](LICENSE).
+
+**Apakah MINIM menggantikan Windows?** Tidak. MINIM berjalan di atas Windows.
+
+**Perlu akun?** Tidak.
+
+**Apakah tampilannya bisa disesuaikan?** Ya, lewat Theme Studio, Widget, dan Settings.
+
+**Apakah kode sumbernya ada di sini?** Tidak. Repo ini untuk unduhan, dokumentasi, dan laporan masalah.
+
+## Lisensi dan kontak
+
+Lihat [LICENSE](LICENSE). Komponen pihak ketiga mengikuti lisensinya masing-masing.
+
+Dibuat oleh **IRIDESENSI**, studio kreatif digital independen di Indonesia.
+Email: iridesensi.co@gmail.com · [Website resmi](https://minim-iridesensi.pages.dev/)
