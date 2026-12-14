@@ -2,7 +2,7 @@
 
 **Windows kamu, sudut pandang baru.** Aplikasi desktop dari IRIDESENSI yang menaruh aplikasi, kontrol, dan info penting di tempat yang gampang dijangkau.
 
-[**Unduh MINIM untuk Windows**](https://github.com/iridesensi/minim/releases/latest) · [**Website resmi**](LINK_WEBSITE_MINIM)
+[**Unduh MINIM untuk Windows**](https://github.com/iridesensi/minim/releases/latest) · [**Website resmi**](https://minim-iridesensi.pages.dev/)
 
 ![Tampilan desktop dengan MINIM](assets/hero.png)
 
