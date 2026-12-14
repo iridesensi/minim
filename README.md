@@ -2,7 +2,7 @@
 
 **Windows kamu, sudut pandang baru.** Aplikasi desktop dari IRIDESENSI yang menaruh aplikasi, kontrol, dan info penting di tempat yang gampang dijangkau.
 
-[**Unduh MINIM untuk Windows**](https://github.com/iridesensi/minim/releases/latest)
+[**Unduh MINIM untuk Windows**](https://github.com/iridesensi/minim/releases/latest) · [**Website resmi**](LINK_WEBSITE_MINIM)
 
 ![Tampilan desktop dengan MINIM](assets/hero.png)
 
@@ -19,6 +19,46 @@
 | Widget | Jam, kalender, catatan, jam dunia |
 
 ![MINIM Island](assets/notch.png)
+
+## Kenali MINIM
+
+Desktop seharusnya lebih dari sekadar tempat membuka aplikasi dan menyimpan file. MINIM menaruh hal yang sering kamu pakai di tempat yang gampang dijangkau.
+
+### Apa itu MINIM
+
+Aplikasi desktop untuk Windows yang menyatukan akses cepat, informasi, personalisasi, dan produktivitas. Tidak perlu akun.
+
+<p align="center"><img src="assets/poster/01-apa-itu-minim.png" alt="Poster: Apa itu MINIM" width="420"></p>
+
+### MINIM Island
+
+Area di bagian atas layar, sering disebut notch. Buka untuk mengatur musik, melihat agenda dan tugas, serta mengecek cuaca dan baterai.
+
+<p align="center"><img src="assets/poster/02-minim-island.png" alt="Poster: MINIM Island" width="420"></p>
+
+### Dock dan Menu Bar
+
+Dock di bawah untuk membuka aplikasi. Menu Bar di atas menampilkan menu, jam, baterai, suara, dan jaringan.
+
+<p align="center"><img src="assets/poster/03-dock-menu-bar.png" alt="Poster: Dock dan Menu Bar" width="420"></p>
+
+### Pencarian dan Control Center
+
+Ketik untuk mencari aplikasi atau perintah. Atur suara, kecerahan, timer, dan mode fokus dari satu panel.
+
+<p align="center"><img src="assets/poster/04-pencarian-control-center.png" alt="Poster: Pencarian dan Control Center" width="420"></p>
+
+### Widget dan Mission Control
+
+Pasang jam, kalender, catatan, dan jam dunia di desktop. Mission Control menampilkan semua jendela yang terbuka.
+
+<p align="center"><img src="assets/poster/05-widget-mission-control.png" alt="Poster: Widget dan Mission Control" width="420"></p>
+
+### Semua fitur
+
+Ringkasan seluruh fitur MINIM dalam satu halaman.
+
+<p align="center"><img src="assets/poster/06-semua-fitur.png" alt="Poster: Semua fitur" width="420"></p>
 
 ## Syarat sistem
 
@@ -44,4 +84,4 @@ Masalah lain atau ide baru: [buat laporan](https://github.com/iridesensi/minim/i
 
 Gratis dipakai. Lihat [LICENSE](LICENSE). Repo ini untuk unduhan, informasi, dan laporan masalah.
 
-Dibuat oleh IRIDESENSI.
+Dibuat oleh IRIDESENSI. Info lengkap di [website resmi](LINK_WEBSITE_MINIM).

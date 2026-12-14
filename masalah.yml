@@ -1,0 +1,19 @@
+name: Lapor masalah
+description: Ada yang tidak berjalan semestinya
+title: "Lapor masalah: "
+body:
+  - type: textarea
+    attributes:
+      label: "Apa masalahnya?"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Apa yang kamu lakukan sebelum masalah muncul?"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Versi MINIM dan Windows"
+    validations:
+      required: false

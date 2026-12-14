@@ -1,0 +1,14 @@
+name: Saran
+description: Punya ide untuk MINIM
+title: "Saran: "
+body:
+  - type: textarea
+    attributes:
+      label: "Apa idemu?"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Kenapa ini penting buatmu?"
+    validations:
+      required: false
